@@ -1,0 +1,25 @@
+# Local data, backups, and preferences
+*.db
+*.db-*
+*.db.*
+*.sqlite
+*.sqlite-*
+*.sqlite.*
+*.sqlite3
+*.sqlite3-*
+*.sqlite3.*
+attachments/
+td_restore_*/
+/config.json
+/.claude/settings.local.json
+/project-audit.md
+/travel_diary.lock
+/task_diary.lock
+
+# Python and build outputs
+/.venv/
+__pycache__/
+*.py[cod]
+dist/
+build/
+.DS_Store

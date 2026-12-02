@@ -1,0 +1,9 @@
+﻿# macOS 安装提示：sqlcipher3 是源码包，pip 编译时需要先 `brew install sqlcipher openssl`，
+# 再 `LDFLAGS="-L$(brew --prefix sqlcipher)/lib" CPPFLAGS="-I$(brew --prefix sqlcipher)/include" pip install -r requirements.txt`。
+PySide6>=6.7
+pyinstaller>=6.0
+markdown>=3.0
+Werkzeug>=3.0
+sqlcipher3>=0.6.2
+cryptography>=41.0
+pyobjc-framework-LocalAuthentication>=10.0; platform_system=="Darwin"
